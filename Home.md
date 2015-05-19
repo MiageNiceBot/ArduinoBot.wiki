@@ -8,6 +8,8 @@
 
 + IA parcours d'un labyrinthe
 
++ IA A* si connaissance du laby
+
 ### Liens utiles \:
 
 + [Arduino robot](https://processing.org/)
